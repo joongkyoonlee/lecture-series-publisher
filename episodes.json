@@ -243,7 +243,7 @@
         ]
       ],
       "duration": "12분 00초",
-      "status": "draft",
+      "status": "published",
       "description": "콘텐츠 + 디자인 시스템 JSON (+샘플 SVG)을 넣어 첫 SVG 슬라이드를 만듭니다. 확대해도 깨지지 않는 SVG의 장점 확인.\n\n▶ 시리즈: 생성형 AI로 PPT 만들기 (전 14편, 매일 1편)\n강의: 이중균 · 한국데이터사이언티스트협회 파트너 · AX 전문가\nhttps://joongkyoonlee.org",
       "tags": [
         "생성형AI",
@@ -253,7 +253,9 @@
         "SVG",
         "공무원 AI교육",
         "업무자동화"
-      ]
+      ],
+      "youtube_url": "https://www.youtube.com/watch?v=tihKXdcxnr0",
+      "published_at": "2026-12-29T07:07:11+09:00"
     },
     {
       "id": "ep09",
@@ -269,7 +271,7 @@
         ]
       ],
       "duration": "6분 00초",
-      "status": "draft",
+      "status": "scheduled",
       "description": "파워포인트 삽입 → 그림 → SVG, 그리고 '도형으로 변환'으로 글자·색·도형을 하나하나 수정하는 법. 이미지형 PPT의 답답함 해결.\n\n▶ 시리즈: 생성형 AI로 PPT 만들기 (전 14편, 매일 1편)\n강의: 이중균 · 한국데이터사이언티스트협회 파트너 · AX 전문가\nhttps://joongkyoonlee.org",
       "tags": [
         "생성형AI",
@@ -279,7 +281,9 @@
         "SVG",
         "공무원 AI교육",
         "업무자동화"
-      ]
+      ],
+      "scheduled_for": "2026-12-30T08:00:00+09:00",
+      "zernio_post_id": "6b32e46fcebeb7b85ac328d1"
     },
     {
       "id": "ep10",
@@ -295,7 +299,7 @@
         ]
       ],
       "duration": "10분 30초",
-      "status": "draft",
+      "status": "scheduled",
       "description": "AI에게 PPTX 변환을 시킬 때 이미지형(PNG)·수정 가능형(파이썬)·하이브리드 3가지 방식의 장단점과 프롬프트.\n\n▶ 시리즈: 생성형 AI로 PPT 만들기 (전 14편, 매일 1편)\n강의: 이중균 · 한국데이터사이언티스트협회 파트너 · AX 전문가\nhttps://joongkyoonlee.org",
       "tags": [
         "생성형AI",
@@ -305,7 +309,9 @@
         "SVG",
         "공무원 AI교육",
         "업무자동화"
-      ]
+      ],
+      "scheduled_for": "2026-12-31T08:00:00+09:00",
+      "zernio_post_id": "6b32e4793373c4d3345b4457"
     },
     {
       "id": "ep11",
@@ -321,7 +327,7 @@
         ]
       ],
       "duration": "12분 10초",
-      "status": "draft",
+      "status": "scheduled",
       "description": "부서에서 쓰는 PPT 빈 양식 한 장으로 기관용 디자인 시스템을 만들고, 콘텐츠를 넣어 SVG로 검증·튜닝하는 흐름.\n\n▶ 시리즈: 생성형 AI로 PPT 만들기 (전 14편, 매일 1편)\n강의: 이중균 · 한국데이터사이언티스트협회 파트너 · AX 전문가\nhttps://joongkyoonlee.org",
       "tags": [
         "생성형AI",
@@ -331,7 +337,9 @@
         "SVG",
         "공무원 AI교육",
         "업무자동화"
-      ]
+      ],
+      "scheduled_for": "2027-01-01T08:00:00+09:00",
+      "zernio_post_id": "6b32e47e6f466f31e382ffa3"
     },
     {
       "id": "ep12",
@@ -351,7 +359,7 @@
         ]
       ],
       "duration": "14분 50초",
-      "status": "draft",
+      "status": "scheduled",
       "description": "인구주택총조사 577쪽 PDF를 NotebookLM에 넣어 한 장 요약, 표 숫자까지 정확히 가져오는지 검증. 공공 업무 활용 포인트.\n\n▶ 시리즈: 생성형 AI로 PPT 만들기 (전 14편, 매일 1편)\n강의: 이중균 · 한국데이터사이언티스트협회 파트너 · AX 전문가\nhttps://joongkyoonlee.org",
       "tags": [
         "생성형AI",
@@ -361,7 +369,9 @@
         "SVG",
         "공무원 AI교육",
         "업무자동화"
-      ]
+      ],
+      "scheduled_for": "2027-01-02T08:00:00+09:00",
+      "zernio_post_id": "6b32e4864ac09131f93a32e7"
     },
     {
       "id": "ep13",
@@ -377,7 +387,7 @@
         ]
       ],
       "duration": "7분 30초",
-      "status": "draft",
+      "status": "scheduled",
       "description": "NotebookLM에서 바로 슬라이드를 만들 때 내 디자인 시스템 JSON을 붙여 넣어 우리 양식대로 뽑는 법.\n\n▶ 시리즈: 생성형 AI로 PPT 만들기 (전 14편, 매일 1편)\n강의: 이중균 · 한국데이터사이언티스트협회 파트너 · AX 전문가\nhttps://joongkyoonlee.org",
       "tags": [
         "생성형AI",
@@ -387,7 +397,9 @@
         "SVG",
         "공무원 AI교육",
         "업무자동화"
-      ]
+      ],
+      "scheduled_for": "2027-01-03T08:00:00+09:00",
+      "zernio_post_id": "6b32e48a4ac09131f93a3303"
     },
     {
       "id": "ep14",
@@ -407,7 +419,7 @@
         ]
       ],
       "duration": "9분 00초",
-      "status": "draft",
+      "status": "scheduled",
       "description": "AI가 만든 이미지 PPT(PDF)를 편집 가능한 PPTX로 되살리는 도구 활용과 시리즈 마무리.\n\n▶ 시리즈: 생성형 AI로 PPT 만들기 (전 14편, 매일 1편)\n강의: 이중균 · 한국데이터사이언티스트협회 파트너 · AX 전문가\nhttps://joongkyoonlee.org",
       "tags": [
         "생성형AI",
@@ -417,7 +429,9 @@
         "SVG",
         "공무원 AI교육",
         "업무자동화"
-      ]
+      ],
+      "scheduled_for": "2027-01-04T08:00:00+09:00",
+      "zernio_post_id": "6b32e48fbdac7d0629f30d34"
     }
   ],
   "playlist_id": "PLfvfRjza5HL0"
